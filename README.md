@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I’m Said 👋
 
-<!--
-**saidchess2008-del/saidchess2008-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I specialize in Python development with a focus on AI/ML. I have a solid academic foundation (CS50P course), I actively practice solving algorithmic problems on LeetCode, and I work on applied projects in the fields of machine learning and Large Language Models (LLMs).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠 My Tech Stack & Tools
+* **Languages:** Python, SQL, Bash
+* **ML & Data Handling:** `scikit-learn`, `pandas`, `numpy`, Jupyter
+* **Tools:** Git, GitHub, VS Code, Linux/CLI
+
+#### 🎯 What I’m Working On Now
+* Studying OOP and architectural patterns in Python
+* Classical machine learning (`scikit-learn`) and working with LLMs
+* Algorithms and data structures (LeetCode)
+
+---
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saidchess2008-del&show_icons=true&theme=tokyonight&hide_border=true)
