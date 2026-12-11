@@ -1,6 +1,6 @@
 ### Hi, I’m Said 👋
 
-I specialize in Python development with a focus on AI/ML. I have a solid academic foundation (CS50P course), I actively practice solving algorithmic problems on LeetCode, and I work on applied projects in the fields of machine learning and Large Language Models (LLMs).
+I specialize in Python development with a focus on AI/ML. I actively practice solving algorithmic problems on LeetCode, and I work on applied projects in the fields of machine learning and Large Language Models (LLMs).
 
 ---
 
