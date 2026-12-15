@@ -1,57 +1,70 @@
 <div align="center">
 
-<!-- Анимированный темный баннер -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=180&section=header&text=Hi%2C%20I%E2%80%99m%20Said%20%F0%9F%91%8B&fontSize=42&fontColor=c9d1d9&animation=fadeIn&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20%26%20LLMs&descAlignY=58&descSize=18" width="100%" />
+<!-- Встроенный SVG-разделитель с оранжевым акцентом -->
+<svg width="100%" height="14" viewBox="0 0 800 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <line x1="0" y1="7" x2="340" y2="7" stroke="#21262d" stroke-width="2"/>
+  <circle cx="365" cy="7" r="4" fill="#F97316"/>
+  <circle cx="400" cy="7" r="6" stroke="#F97316" stroke-width="2" fill="#0d1117"/>
+  <circle cx="435" cy="7" r="4" fill="#F97316"/>
+  <line x1="460" y1="7" x2="800" y2="7" stroke="#21262d" stroke-width="2"/>
+</svg>
+
+# Hi, I’m Said 👋
+
+<!-- Появляющаяся печатающаяся строка в оранжевом тоне -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1100&color=F97316&center=true&vCenter=true&width=520&lines=Python+Developer+%7C+AI+%26+ML;Applied+Machine+Learning+%26+LLMs;Algorithms+%26+Data+Structures+%28LeetCode%29" alt="Typing animation" />
 
 </div>
 
-I specialize in **Python development** with a focus on **AI/ML**. I actively practice solving algorithmic problems on **LeetCode**, and I work on applied projects in the fields of machine learning and **Large Language Models (LLMs)**.
-
 ---
+
+> Focus on clean **Python** code, applied **AI/ML & LLMs**, and sharp algorithmic thinking on **LeetCode**.
 
 ### 🛠 Tech Stack & Tools
 
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `SQL` · `Bash` |
+| **ML & Data** | `scikit-learn` · `pandas` · `NumPy` · `Jupyter` |
+| **Workflow & OS** | `Git` · `GitHub` · `VS Code` · `Linux / CLI` |
+
 <p align="left">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <br/>
-  <!-- ML & Data -->
-  <img src="https://img.shields.io/badge/scikit--learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Jupyter-161b22?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
-  <br/>
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-161b22?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikitlearn&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/pandas-161b22?style=flat-square&logo=pandas&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/Jupyter-161b22?style=flat-square&logo=jupyter&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/VS%20Code-161b22?style=flat-square&logo=visualstudiocode&logoColor=F97316" />
+  <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=F97316" />
 </p>
 
 ---
 
-### 🎯 What I’m Working On Now
-- 🏛 Studying **OOP** and architectural patterns in Python
-- 🧠 Classical machine learning (`scikit-learn`) and working with **LLMs**
-- ⚡ Algorithms and data structures (**LeetCode**)
+### 🎯 Current Focus & Roadmap
+
+| Track | What I’m Building & Practicing | Status |
+| :--- | :--- | :--- |
+| **Python Architecture** | OOP design, clean modules, and architectural patterns in Python | `Active` |
+| **ML & LLMs** | Classical ML pipelines (`scikit-learn`) and applied LLM workflows | `Building` |
+| **Algorithms** | Data structures, complexity optimization, and **LeetCode** practice | `Daily` |
 
 ---
 
-### 📊 Stats & Activity
+### 📊 GitHub Stats
 
 <div align="center">
-  <!-- Карточка статистики под фон GitHub Dark (bg_color=0d1117) -->
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=saidchess2008-del&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=58a6ff&hide_border=true" />
-  
-  <!-- Карточка топ-языков в том же цвете -->
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidchess2008-del&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=8b949e&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=saidchess2008-del&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=f97316&icon_color=f97316&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidchess2008-del&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=f97316&hide_border=true" />
 </div>
 
-<br/>
-
 <div align="center">
-  <!-- Змейка контрибуций для темной темы (если настроишь GitHub Action) или график активности -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saidchess2008-del&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" />
+  <br/>
+  <svg width="100%" height="14" viewBox="0 0 800 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="7" x2="360" y2="7" stroke="#21262d" stroke-width="2"/>
+    <rect x="385" y="2" width="30" height="10" rx="2" fill="#F97316"/>
+    <line x1="440" y1="7" x2="800" y2="7" stroke="#21262d" stroke-width="2"/>
+  </svg>
 </div>
